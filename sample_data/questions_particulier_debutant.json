@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "a6d24108-7595-425a-a058-2b49930e49d2",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 1 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "eed877bb-bee8-47be-b284-d6c0d1d448fc",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 2 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ced21cf4-a586-4b5c-97f6-8914fff8766e",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 3 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "43f56ded-4a2d-4d4e-b4c9-1b196f4053bb",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 4 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d607a185-003c-4b3a-b8b6-62d19d45921a",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 5 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "55a9843d-82a3-41e6-98a2-d5ebc12d4b68",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 6 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f37dbc79-339b-4b47-aa46-813188f3401d",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 7 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6443e4de-08f7-4363-95a2-692b810445b1",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 8 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7d7a9ae7-01d9-4b00-932d-e2fea012a1a9",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 9 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0d9ee34d-ed18-400a-9cf0-c006b4d7ae66",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 10 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "98ca959f-64c7-43e9-95ec-c0f3d9b10914",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 11 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d54fca1b-29d1-4a17-81a7-b130d0f0ccb6",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 12 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ba78dfac-9530-475b-8e65-f36baf0e457e",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 13 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "bb129708-08e7-4cab-941c-896891187ef1",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 14 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e965c8c5-5f41-47a9-8c77-e6f867d84f55",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 15 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b4b45b96-f2a4-4e72-9c3c-f16335a41c9d",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 16 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "3986382e-51d9-49a5-bd1e-22d3a41daa93",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 17 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8a37b8d9-5052-47e2-a9cd-438d25752770",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 18 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b01f1713-a6df-41a1-8809-3995edf180a7",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 19 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e2c591e3-0451-4edc-b726-75d3c57a7bb1",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 20 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f977f2dc-f881-49a0-adbf-9dc17aa0d318",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 21 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "52b040bf-149f-4712-9222-c3d7b96e16fb",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 22 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a6a653df-7f43-4921-b373-51181d5b9061",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 23 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "4ddfe9ff-5a1a-4cb0-a2e5-21d787c9bcfe",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 24 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c737139c-3b9f-42da-b896-1de88daf836c",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 25 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "53ec875d-793b-489c-88f0-75caa987ff83",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 26 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e67efea4-a000-46d6-a5d7-948cadec621a",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 27 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8942de8a-50f5-4235-9f22-59e9dce600f0",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 28 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "70e4121c-7873-426e-9d11-d02994469f03",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 29 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "263ab25a-3889-4fd0-8636-5b8f6e13ed1d",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 30 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ca2d3022-c425-4776-bfe4-c1515ab4230a",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 31 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "013cba8d-a7ec-4041-99f6-0b9cabf41d24",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 32 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "de42eddf-2d5a-4e77-a3a4-886f97d3242b",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 33 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0c09e04c-9900-4763-9a96-836dcf325050",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 34 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ce7a0b7d-66ee-4414-a379-7dd8f3b27545",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 35 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6a4cb3f4-656c-4b1b-be7f-b8e11d755c11",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 36 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "3c143605-2343-4d6f-8855-63c0d85def57",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 37 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a44bb633-d099-46c3-a8dd-6fe1fcbf43f3",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 38 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1bb3b808-034c-44be-ae24-7778433e5907",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 39 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "184a9612-151a-48c1-85dc-1926d9d2ae19",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 40 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "4d0eb586-6a36-43ca-91a6-0098ae31f2cb",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 41 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2a2435da-a9f6-43c8-8f95-64f76130fa40",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 42 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "bd3e1657-8912-4992-92f7-95fa167cfb2e",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 43 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "aa4dd507-8228-431b-82ae-0c7d3da9031f",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 44 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "84d78bae-1d2d-4903-9586-5dec1bfb4cf4",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 45 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "011d29dd-9876-4e8b-bbb4-ab0589241f34",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 46 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0cd912ac-7131-4b98-ac51-cb06101e54df",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 47 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5a1c08cf-037c-46e9-9fde-bb59b741d33d",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 48 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "675b00c0-d57b-47fd-9a31-e492dfb2a9a9",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 49 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7fed4762-a8e5-4b7e-a34c-8978eab887a4",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 50 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a83832af-6b1b-4089-8041-bb0c21b486f5",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 51 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "646f712a-911a-4c20-82cb-b24c30cb2b58",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 52 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "181fb783-ab13-4677-86a9-17da1e9e1fbb",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 53 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d7ec99fa-7714-4a90-8d3a-742ef5d4a1c6",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 54 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0cbcbe88-78df-45db-bf65-baa43941c0d4",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 55 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "23ea83e2-6e0e-4330-b7f6-1298649b07c4",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 56 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "47cb26d6-b4f4-44c2-9f9b-f396e7e170d4",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 57 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e7126ce4-07c9-465f-bb14-43a59c77562d",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 58 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "17204494-6a9e-44f8-acc0-7c3c95aa8dda",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 59 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "22747d64-b238-4f09-94d6-d7d1a70a9d79",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 60 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2cbbbdaf-a719-4835-a92c-253d4de10797",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 61 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e271858a-f706-4f64-8029-505d13101bc7",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 62 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9aeded42-baaa-487f-813a-52c2f65a3e2a",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 63 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d2d36fe6-814c-4c32-99e0-db4421e16439",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 64 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "58e965ca-e88c-4a6e-b869-2acbb9064e3c",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 65 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "4fbc57a1-3b0c-40ba-9581-407747896480",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 66 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9760964e-2ffe-400a-9735-071a18c2ed7c",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 67 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d08b3b9a-4305-49b3-a554-a00455bf9faa",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 68 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f6d4d13f-095e-40ee-840f-95c440cae4e1",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 69 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b87f2648-3806-48f9-b80a-434f99c936dc",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 70 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8d0b13ee-a728-4890-b0ef-39e5bd4fd78d",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 71 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "695d12b1-ba4e-4820-9c5d-fac3930b8477",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 72 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "882f8df8-a34b-4ee7-aedf-fca798c3cacd",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 73 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a54e80fc-5e7c-42d7-8931-b94240ba6734",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 74 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b26bdcb3-8c1a-43ad-a6a3-9f8b400c73c6",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 75 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "42ddbb10-380f-434d-a588-1deb72fee453",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 76 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "21081077-1d42-4b08-9088-e2242265c534",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 77 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "43c7dfd1-1567-4702-97bd-e0a971c56d75",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 78 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "51ab14ed-09e1-477d-8a39-c8caacbf0f2c",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 79 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6aa4c723-dd47-4710-9fe9-e6c44676e126",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 80 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "96063206-7989-43a1-9ad1-6a1e7eedd390",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 81 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9452fc25-1c67-49aa-b806-0511272159d4",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 82 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d0adb3e9-210e-46d6-b213-7cd558492765",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 83 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c2468873-e0ed-43df-9447-2c62ad6e10ed",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 84 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "32b174d3-5ccb-4ffa-8fab-50ddd2f61bfc",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 85 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f118f4e3-2e39-428c-a217-ed5e620273e0",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 86 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "3d001bba-5b5a-4650-9dcd-b0adb65e4848",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 87 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ad15d108-14c1-452b-8db1-887c883fd5ce",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 88 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c0ff48bc-a583-4f48-bc4f-d7ad478b1ef1",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 89 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1dcb2abc-b426-4c76-9249-3c909b6636ec",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 90 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6c4b3be3-0dc7-4293-984e-ad83af9883d3",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 91 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0dbbda45-c3a4-4dc5-8042-d57fa6bdeb4a",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 92 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0d5616c8-2d2c-477f-89ca-99d477e5454e",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 93 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7b63709b-3acf-4f3c-bb1b-00f5b3491466",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 94 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9debe6b2-8165-4b3a-87be-f2564f1b7edd",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 95 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "72ddea58-bd70-4a09-b41e-de8c73468489",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 96 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "47bac8ee-6305-4ec4-8f94-3436289dfe1e",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 97 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "cf2afc5e-effb-4dee-985d-ada23791b05c",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 98 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "06740ba8-f1ab-4a42-9068-b0b5c50d0d14",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 99 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7ca14bce-fb4a-41e6-bb48-fe3e10009f69",
+    "category": "particulier",
+    "level": "debutant",
+    "text": "Exemple question 100 — catégorie particulier niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  }
+]

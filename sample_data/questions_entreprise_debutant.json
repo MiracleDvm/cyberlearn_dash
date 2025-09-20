@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "6ca97359-323a-4912-a48b-8f79250f37d1",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 1 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "fa6b5ee4-7cef-4bf5-95d7-8eccba4b9773",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 2 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b7e06791-be27-44ba-a109-34f0f77b703d",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 3 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d3a1ce56-8c01-4029-8570-7fa10d22118b",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 4 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9bab9fa6-9cc3-4147-8c9f-2020daf1d847",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 5 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ab1b7347-e9b5-4be7-b301-149eb12c27bc",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 6 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b85b31b3-15de-4713-b2fc-3d49ee9db574",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 7 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "88b07a7e-0485-43d3-a5c3-2416e4b0728e",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 8 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1657a08e-aa16-443d-9a24-765a116606e5",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 9 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "619eb49e-7584-401f-a48f-50e45a49e118",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 10 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "98132eef-5bf1-4c1b-b67a-1b068984eb81",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 11 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7b51544f-4b35-43f7-81d8-5edf3bb70fe8",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 12 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f583ad13-f73d-4d13-91e9-558914fbfb10",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 13 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0f539725-1efe-48ae-8366-845a791b2814",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 14 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "40ae55b9-61fe-4a73-90ff-4be53e59d5c7",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 15 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6092b093-2597-4472-86fc-b3dcc93a9216",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 16 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1cbeb138-0a5f-4c85-8d24-ada70158ff28",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 17 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "194faf5b-c1fd-4c06-8bc7-5b0dadd9c580",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 18 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "444a18c0-6077-4bea-9968-668596c88f9b",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 19 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "fa9a4e5f-7b3e-4eb2-bf4c-9943525787f5",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 20 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "364bea4d-530a-4497-9fb6-dfd8b187da5e",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 21 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "09a9d8e1-2e82-432b-a994-1faa47d5e917",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 22 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "4e7fadf2-2621-4077-8abb-112cef7a46d3",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 23 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2c03fd33-96de-4263-b1a3-c9bc29797fdd",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 24 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a1c1b1b5-5e4b-4e4a-934c-9816bf7fdd24",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 25 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "29793aef-1972-4ccd-b521-c7662f0a7b90",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 26 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8f03d42e-5f72-4f22-b7e4-a25af7a51e1e",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 27 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "baa55467-4e2b-461c-9df0-92706b3559c5",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 28 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "4f5b8ac3-7017-4062-a574-1bcadf0fc07e",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 29 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "cd039d33-8896-4320-bec5-f8879185a253",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 30 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9382064b-c346-472f-99b1-e0576e6b6b48",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 31 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "be2d2d46-c3df-42c7-8bc4-3a6feddce731",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 32 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "595380ad-cbdc-4e86-8645-93ef6a4e9e6b",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 33 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0ac57a87-04ab-496e-8b09-bff7eb160206",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 34 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a7aaee4e-2d2f-412b-a98f-665d56ec3760",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 35 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d64a1138-f33d-4e33-989e-2f6999e4c8c0",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 36 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9f8a72b8-3447-46b9-aea7-7e006d59a910",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 37 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c5ec6e47-fef7-43c2-bd0a-1ed9775067a2",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 38 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a8b9e214-819e-4bb9-8582-8219f19c2324",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 39 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "aa549ddf-37aa-43c8-9dcb-a86a6b842a86",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 40 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "dd7edab1-cbd2-4cf1-ae55-889070806d70",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 41 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "691b769d-0c68-4356-bcbd-70884ba37d3c",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 42 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "837ed11a-c09a-4715-aba9-5db4a83690cd",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 43 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ee259d85-ec54-4aeb-93dd-b8720ad37042",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 44 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0694de45-b8e7-48f3-921c-8ce8378b7918",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 45 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1b16accb-a486-47e6-8a37-c3f2e2a92607",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 46 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "41cf79ba-8191-4258-8cb8-1bd8596dc99d",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 47 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a15f1161-7a01-4ec9-9ddb-7670bfddc23a",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 48 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8c4347fe-0e7c-4eab-ad0e-01f19be44052",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 49 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0d88b4f5-c392-47aa-b6cc-c56b5c6e6677",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 50 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1a46b3f8-8923-40cc-af65-50f770c3985c",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 51 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "3e51d85e-a0b1-4e34-9708-7722dd3d75b9",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 52 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ba98e269-18cf-408a-b5bd-a26754864b9a",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 53 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1884fd87-6972-41f4-a8cb-4683ddbf1eaa",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 54 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5b78b3cc-f570-4360-aa14-c57ceb0ecc93",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 55 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d3ac541d-0327-455d-9369-588d8fce2049",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 56 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6e7e9e0b-548a-45bf-bda9-df6f950f3095",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 57 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "cb5064cc-5a27-4d82-82da-b3c5037132a4",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 58 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6eb95d80-b85a-4ac9-a9b8-6b37898d1928",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 59 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "323ce026-7ffd-4046-8d86-0c0b1c43d9a3",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 60 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "61d6d00e-6d67-4526-a3ad-da471ff801b0",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 61 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "96d76782-89a6-438e-b3a0-6d22a9647992",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 62 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "27dd40a4-1382-4bea-93bf-91e693efcd07",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 63 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "3ed2b976-f501-4ba0-8ebe-2d922a2eb16c",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 64 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "abdf7787-c709-45da-9eb2-5d616fa0fe35",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 65 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8b595bc6-4bf2-4565-aa33-c931ac502e08",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 66 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e1f4ad9e-0c84-4a29-82c5-4cda7bbe5e68",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 67 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "636fcd91-f65e-4914-9b74-cdb0b35a20ce",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 68 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e53a73ed-3aab-40b3-8368-27486706c08f",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 69 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c8dac695-1b63-49e8-b6c1-92066bf2bfdf",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 70 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a68f951e-c702-4a88-9f93-5353537b1c17",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 71 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9102429b-be8a-4a87-9433-824bb499f421",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 72 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8609e17f-605e-4e3f-8049-3f06f2d110d5",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 73 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "813a1dcf-275a-40f6-a711-9c55cc72bdbb",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 74 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8400f133-a263-4e9e-a25c-c64d7d6171b8",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 75 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2e18ae95-e285-4579-a666-0c055834d4c5",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 76 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7981043f-b0fa-4e72-9e9d-0cf3cdd31f1c",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 77 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "223c3954-3a53-4fba-9685-796166c64a78",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 78 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b2f5f327-c5fd-4a3e-8198-665cecd8c044",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 79 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "07264db3-c839-4d10-a520-072ab686e1e3",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 80 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7e46de86-c2b8-4f85-af38-09654cd402f7",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 81 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6fb9f2df-bb4c-4254-a51c-f37bea6ec8f7",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 82 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ae705d89-3cfc-4de3-b1d7-6d8ff27ea2fa",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 83 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5eb00040-02b4-4645-8be0-00f82e4b3b16",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 84 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "cc4f5982-f59c-4743-be5a-b52d017d6197",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 85 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8a0bdb4a-c772-44ea-bec5-c4798c2441fe",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 86 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "cd333964-4327-441a-9d2b-9b03e3c57ea7",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 87 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7e307b4f-ed13-45c2-b6cb-62afa5b92067",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 88 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "51e195b6-7c6f-454a-b751-1ede1d77566e",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 89 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "20f32407-7f29-4c73-8970-c50ea3085366",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 90 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ea359ebc-be46-4783-a638-47ed15348118",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 91 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "35070940-cc39-4d91-9ad7-e3d2fa9754dc",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 92 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d39771be-3683-4965-9c63-400502ed9677",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 93 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b37a65d9-40de-450d-9962-bd23f6159f16",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 94 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d0d5149e-aad0-41c7-9b4f-f03183c268bc",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 95 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7dec2844-5faf-43ed-8c62-c830eba8bf38",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 96 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "da78ae5a-15d9-448c-a44d-a9cf11fc4fd3",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 97 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "3e98ba1a-4cab-4357-8722-152a24ba2ba5",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 98 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c80f8cf5-946d-40d1-ae8f-b91006804c7d",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 99 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "68e043c6-650d-405a-834d-431ddb89b594",
+    "category": "entreprise",
+    "level": "debutant",
+    "text": "Exemple question 100 — catégorie entreprise niveau debutant : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  }
+]

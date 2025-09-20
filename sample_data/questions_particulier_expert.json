@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "a55474cd-44d4-4a60-8a19-c9cbc359560c",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 1 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b814d5ba-b5f1-41ff-b57f-7fb8a4bec752",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 2 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a36b101e-0999-4266-a7dd-e987f41e67ce",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 3 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "01c08575-fe87-4ea8-8057-ae48c706b461",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 4 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b4245f0c-dd15-4ad2-bd1d-f5fd3757358b",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 5 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "832a70d4-3848-49ac-a83f-4bb47a23c24e",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 6 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7252fd37-9eed-47fa-aa53-6a9713af64a6",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 7 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1dd60d58-4474-4149-9e57-d8c8b92deee9",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 8 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e2d340cd-d066-40b5-9bfe-34539884723d",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 9 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ff8c2341-ab01-4d27-856d-3be9ada0c950",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 10 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "77c420d5-0548-48a4-ab60-e71741f4ccd2",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 11 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "dd490a8e-000c-403a-91b3-7ec8bac54162",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 12 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1a0073e4-3d37-4ca1-b4b9-1771c7b6067b",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 13 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f69c4719-b38e-4fdc-b570-b20c56fe3e25",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 14 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f226dbd1-9101-4a28-8011-67d8e84d7a2f",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 15 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "99add448-100e-44c0-9b3c-2c3a89162e0e",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 16 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8627fba0-4d77-44da-8b25-dc1bf9a54a3a",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 17 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a1581f07-caa2-4265-b607-f7ba94faa3af",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 18 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "4d51466d-db57-4b62-9a48-8c9888def0bf",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 19 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "de272675-962e-4cc5-b158-626ae2311c17",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 20 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8fbf126e-bcfd-43f3-845c-93860300c55c",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 21 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "01b1395b-300c-40be-a3c4-a0ace19f36bd",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 22 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "781b5f31-043d-49fc-b216-3bf3b0b6fec2",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 23 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "49d3c9a8-2f8e-4a9e-92a6-a46c83068f4a",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 24 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "81e871ad-37c8-46cb-9d07-fb056987d4d9",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 25 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "3f0b82db-ca7e-42f0-bff3-96726752af92",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 26 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c0fa70e7-a227-47cb-acf5-f4fbe364d1d9",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 27 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6697feb7-64f8-4053-bbd9-97128bec6c4e",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 28 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "37bcc79d-2b5f-4d57-a241-a851d14907d8",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 29 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b93884ac-6d90-49e2-8668-30d2e37f8696",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 30 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "bc3e0c49-153a-44a1-a0ba-febd71464912",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 31 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e0c11848-710e-44c2-a134-8350af65f886",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 32 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "95a138ad-a36e-430b-9450-05f7fa0a5ba3",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 33 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "48e993b8-185f-46c2-9f70-298df6c27ef9",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 34 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d0375b9c-578f-4faf-8ede-3954bccaf6c2",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 35 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "207d2728-23c7-419d-981d-4e399f890ebf",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 36 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "14ce39ec-1f0d-4b03-a896-b6d949d28cc8",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 37 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "59814a0e-5c81-4e99-9e9c-188414af4c42",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 38 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a95cbf22-a03f-4daf-b37d-214cc3795d89",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 39 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8770973c-d87d-41c4-abef-4f98206dcb88",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 40 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "3a4c6c1f-7a99-41cf-92a2-99cb7e9943f5",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 41 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0c5d4f75-fefb-4d2c-bda6-092d23d39555",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 42 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "215ff9c3-0df1-4555-b0b7-b804bb2cc549",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 43 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "22105c7a-534f-4938-ae7e-a2a28590eccb",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 44 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9781a311-8511-4d4a-aed2-4319aeb68762",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 45 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1cd9fb7d-3e43-45aa-b889-f628b5e79664",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 46 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c2c51a0e-3b0e-481f-a120-3e3b54331c4e",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 47 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a566e293-0168-47ba-b463-7f6ea50a6d9f",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 48 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "405d8966-9d64-48d2-a65e-17dfd71a7a54",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 49 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "095291b4-4260-4901-9d74-7f36574b79e7",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 50 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7cd4a38f-55d0-4cf9-b164-735de12bbf9e",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 51 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c0a6f17d-4859-4360-a766-a7022b3b3269",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 52 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d6a19c1c-6651-41d7-b69a-bc365e902dd8",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 53 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "913200ec-575f-446b-a509-2cd46894ae24",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 54 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "23fb6a1d-639d-49dc-99c9-31e6902f17e4",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 55 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f439cc88-79ee-46e8-8adb-aaf9081833f4",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 56 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "be37025c-fb57-4a2f-b22f-0f7654c4d64d",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 57 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1f4e180b-5c2e-4bd5-a117-c69cbf545839",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 58 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "077a17f3-37b4-4ec3-8e3e-0c399aa70f18",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 59 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "cc078db0-2678-427b-bd57-1a179efddb6d",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 60 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5b8708d1-3ac6-4d29-b2a6-b4ff26db9de0",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 61 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c68f3a4e-a96d-4485-a248-a20e2b4cb35b",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 62 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c4b6e35c-8a94-40a8-811d-17c71df62690",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 63 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7caaf9a3-8bba-4475-a046-9642b17fb3cc",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 64 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c132bb92-e1fd-4128-aa9f-a9478fe0f2a0",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 65 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "24d0d5de-bb92-4073-8eed-bd0013f3e6b4",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 66 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "64b15702-9523-493b-afdb-b93f63f97252",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 67 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "69a5614d-92d7-44bd-a629-bcc3b1dce59c",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 68 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6fb411ee-25a3-440b-b393-faf6e0e4e5ee",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 69 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2b1135ef-cc2c-44f7-bf13-f6e88f54bc2b",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 70 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d6dcf5b5-5f98-41b4-89cc-b86f23c64119",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 71 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "3e96e57a-3c7b-4ed0-9291-5dd3ff6a0bda",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 72 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "69da28ef-43b6-40e8-a6f0-e30f0778daae",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 73 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "52b71fd9-ea12-4ab2-b29f-4e9cf3ef38dc",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 74 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d25c1b8d-924b-4e8b-8291-3c10082a32db",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 75 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "bb87a09d-8f58-4b99-a68c-6024b27df994",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 76 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b8b8836d-dcb1-466a-8a0d-751bb92face7",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 77 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "75a66cb4-5ac0-4593-8b51-e3d8f53679f9",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 78 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1b2cc513-c59d-49d7-8cbe-b041e9545c6f",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 79 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d42a602b-7ad7-4c78-af2d-f2d74d73f86b",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 80 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a6babcef-cb90-4153-a3c4-cc72fec011d9",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 81 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f606e760-840f-4653-b44f-8fba09830f16",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 82 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "54e2e641-2a4c-4bb7-8ec8-192d77c9e242",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 83 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b11fb47d-8428-41cc-a0f0-390595ca0c52",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 84 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f69e1aa8-94d2-4fac-9ba2-58053503dcdb",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 85 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "76b40c9e-3edc-4548-9660-aedad32edade",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 86 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2e0a0453-1dbe-4739-abcd-8c84ba71791b",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 87 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ca628152-f126-45ee-b7e7-bad349fa6fc8",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 88 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8082aa5a-3e86-4396-9310-945a4c3dbe0d",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 89 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "102f1818-3061-4e55-bf27-f420f4917544",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 90 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0c451ac5-402c-4193-8d7e-a28d8340cf2a",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 91 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1dfa390b-2ffb-49d8-b025-75f39b8b4d0a",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 92 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7ec021e1-8436-4830-b937-128269b52251",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 93 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "20037d17-94a3-4e17-a159-0a46f29c2911",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 94 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "3a23eb69-3373-42d1-ab9d-148401c93a41",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 95 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "43e62b9b-4acf-485f-8c99-6598c5ae4d46",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 96 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0e5e9ff5-5536-4932-b8bf-68ce8cef0432",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 97 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "68c58645-41d3-408a-9cca-222ac2b2bb92",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 98 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "66bc3a4e-a37c-406c-9142-c95b82409bf3",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 99 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "54ee812d-0c69-4bf5-8830-5f889eb4276f",
+    "category": "particulier",
+    "level": "expert",
+    "text": "Exemple question 100 — catégorie particulier niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  }
+]

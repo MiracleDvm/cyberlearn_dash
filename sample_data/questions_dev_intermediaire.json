@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "07f2701c-3f96-45ff-a713-0eb97006a756",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 1 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "508fb34d-bfe7-49af-81d6-59758bedc7df",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 2 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "16efd101-8a02-4879-9810-a8a824887033",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 3 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2e2f26cb-73db-4c27-a26a-356ddfe51252",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 4 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "dd8026e7-076c-4770-87d5-9939961b76d6",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 5 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "34b5480e-8de4-4756-808d-d053a32f2e1b",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 6 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "3cc46f47-3d49-4127-8ade-714fdfd7e042",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 7 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d17e7def-a378-4498-b29e-62c7487389e5",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 8 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5be8bfa6-d581-4e1d-a1e4-2bca85ce1e55",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 9 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ab6659b4-e93c-42c0-8adb-2108567f5896",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 10 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c86b1c89-cab6-442d-a75d-669060dd98ba",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 11 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9708874c-3a99-485b-ac94-0cb567956bfe",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 12 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ef5b90d2-ab91-4d99-86ef-08fe5b9ffb2a",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 13 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f5130000-f236-4ea1-ae78-15c9d54bce07",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 14 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9a30a6fa-c0d1-49d2-9a35-c7bb59b073e2",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 15 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b6f8a1f0-82b1-406f-a8a0-a7db3e776950",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 16 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "3a7a84b7-bdd1-47ed-b81c-954ad78c1b41",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 17 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c3ec10fe-54b3-46b6-beb1-dd284f491d3b",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 18 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "17630ad5-7182-41c3-a7eb-c92cbe22e31e",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 19 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "07788a02-60e2-4007-be78-ec9ea22f3ae6",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 20 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ff6fb712-6558-4e3a-8fd3-b6221da04871",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 21 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0b0ecb28-7eb7-4418-8ee5-d93b838b4684",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 22 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "bd9dbe5b-6cb3-49bb-99fb-0c2b699efc99",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 23 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "00ae378e-0c63-477c-8601-9080d3d24633",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 24 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1efab08d-b27d-46b0-b4c0-14eeb39b9765",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 25 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6b9831c6-3d53-4ef5-8a9c-df93b0d49193",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 26 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5a2b7a9b-86bb-491f-8ee3-3b06d41e7404",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 27 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "bd43cfc9-1018-4486-a434-4ab273db80e3",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 28 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2eaeace6-0e8e-46af-bd3f-3c2cbb79c538",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 29 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5ed91e8e-2e8a-4dd9-87cc-953d81b3f311",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 30 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5715fd17-54a8-4dc6-8097-b07dca35680d",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 31 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1f8f9b00-096a-4270-a72d-70accfcb1055",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 32 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b55d9928-1a69-418f-b493-6c8efe74bfcd",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 33 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f3aa5324-3021-4d32-820b-49cb8a6f21a8",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 34 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "16ac4fec-0653-4b96-9c11-ffdcfa5abc7b",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 35 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e33162ec-3057-42e6-bf35-5aa6422391e5",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 36 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7c42c1fc-80c9-40b4-bd6e-84f26c0a70c9",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 37 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9ea0a4da-a0e7-4e37-bd57-c81521b885e2",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 38 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ca66cfd9-07c0-458d-adbb-be68e2ebd5c9",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 39 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a7112953-23d8-41cc-b636-8f85f47195f7",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 40 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b7ef9404-a916-42bc-8031-a968c443d5e7",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 41 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9c5f646c-e245-4472-ae5f-0fca30d69260",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 42 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "4bcf337e-4d82-42ac-a82c-9d97298bd0ec",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 43 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "4da87932-c2f8-4e24-bac9-a6d76c8a1570",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 44 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2d2a5c94-7f6a-41ae-84c9-3352c276d927",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 45 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "66adbe03-7081-4c3b-8e11-97c55c8fee42",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 46 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e4d8c14c-2f24-455c-990f-2ad84d559667",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 47 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "14c2f007-95cf-455f-96fc-6c6ffd3b1eb1",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 48 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d13624ca-e926-442b-b6fe-72581ec49dd4",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 49 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2dbeaef0-feb3-4999-b381-89974e846612",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 50 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "bdc5a9b5-6b8e-4e27-ba02-11167e3074c6",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 51 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e97663ad-a92b-462f-b68a-67d8a9085252",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 52 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "95b8d380-f9ca-42be-8f62-b7e202d46749",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 53 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1c44f03b-dac9-4675-9719-32fc4e4a8085",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 54 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "36d6f4c6-4c40-42f4-a204-53c139d41c5d",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 55 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "64c36541-3e29-4a39-be0a-c1727b0311cf",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 56 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "949b6262-6041-49c6-a9cf-8d8c6ada8061",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 57 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c2070baf-71a4-477f-80f1-9612475bba63",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 58 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "4162ea05-a02b-4b23-b21a-a9a6edbfe768",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 59 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "88c7c8d2-469c-4c6a-9a75-0093cd32074a",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 60 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "cdc80979-5c8d-49eb-98e4-e29fe92f101b",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 61 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "49ead6c6-3d80-4541-abb1-48bb6e842e66",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 62 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8c604781-54ff-4883-9bf2-7c5257c60d98",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 63 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b3d50e8a-ba1a-43bc-ae60-6e1db2d2a5f2",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 64 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "74de7cb5-fdab-4b81-9857-16355febee08",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 65 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "4074338b-ff6e-4afc-b426-166fa1fa7e9f",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 66 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "db48d4f8-8314-4754-8b4d-8923641440d1",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 67 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ebffc4cf-0e62-4a6b-ba39-d52768c3b4d1",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 68 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "df879ab1-d304-42cf-b978-e3abde438705",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 69 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5f9b6883-82cc-4981-ac76-efed7ed62a2d",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 70 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "4bd4b6c1-d77f-4931-8287-dd488b14f5e1",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 71 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e350a4c2-dfa4-4ab4-bcb6-4c1c8b814e0a",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 72 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e870f16c-59d6-4d56-953f-e53c56c6a604",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 73 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "bff987cf-ba98-4afd-8e41-dabe9350194a",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 74 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c98829fb-c4dc-4ff4-9b41-31155c1966b8",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 75 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "573b009f-4b5d-4d1e-8961-0eaeaaa14899",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 76 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5f791f89-7991-43c2-b82e-171da2a06c9c",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 77 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "3dc54392-7315-4aed-b3a4-522b20417138",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 78 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "96eee066-d729-4529-a062-d80987263bfd",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 79 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d8d151b7-5e6c-4a83-9d85-23064d657cee",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 80 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "39ead682-6e3a-4caf-b6fe-b0e9e7d49254",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 81 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ed527756-6018-487c-a1f3-76483c6d12ef",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 82 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0028c595-e72f-42f3-ab64-2c7a954aa27f",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 83 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c8507606-54fe-461d-b5df-0f5106885594",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 84 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0e305b96-18d5-4b3b-94d6-dcc210935bdb",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 85 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2e709052-44f9-40ed-91d3-461430160960",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 86 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "71fcb37e-1131-40cf-965e-a4e7a2f77f9f",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 87 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2b26936a-4e0c-4798-bebd-18780b214a6f",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 88 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ccd68e8e-7e19-4259-891d-1233ea5f9181",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 89 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ef532013-7d0b-476d-81e3-8dfc84ddff1a",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 90 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b0bda083-e0c5-453b-b589-a12f8afe731a",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 91 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5889c922-5f8e-4da2-b0f6-6575f675cb6f",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 92 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "709c621c-9939-449f-b8a4-28829bf753a6",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 93 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "fd44fa34-f17d-489c-bfa4-16abb4de6204",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 94 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5c1de1fe-dccf-48ff-b25d-fd723cfea52f",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 95 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "478e55ad-379b-4277-8238-6628489aec93",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 96 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a818dc94-ce16-4b40-aca9-1d900e547227",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 97 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "61cce5d8-a20b-4bb0-bc2c-89ed1dd0fea5",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 98 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f09800c2-c245-4012-8507-6edd83dae8a3",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 99 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7ba15282-975b-4756-850e-9b5abae835c5",
+    "category": "dev",
+    "level": "intermediaire",
+    "text": "Exemple question 100 — catégorie dev niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  }
+]

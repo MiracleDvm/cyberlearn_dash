@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "12d8651e-a9c3-47f6-b7a6-90a79c0392f6",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 1 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ce51c9ec-cccf-418a-8b4c-8537ca343cfd",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 2 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "bb4632a8-0b67-4928-b714-6b64977a186f",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 3 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a652eaf6-9993-4c29-9107-c36ba71cb1a5",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 4 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8aa04a97-3224-4d87-bbdc-760049b2abad",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 5 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "77c2d89e-e9d9-4c44-b261-d2ef006fc372",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 6 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0cca96e4-e4bb-4650-8700-fa822f7e201c",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 7 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7d172f5f-d161-4eee-a4b9-189f2bf44982",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 8 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1baa2694-74a4-427d-937c-6bbac3ad906a",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 9 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "68273c87-2d01-4b32-bc9e-5e56f14a6506",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 10 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a0f46528-9594-4878-9722-14bab1b48634",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 11 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "991f9fe7-2993-4e08-9473-99859db8d995",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 12 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "de25d348-79c2-4636-a9c8-172f149fbda0",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 13 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d085068f-14bd-40b7-b70c-e6fe3ed63afb",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 14 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "01591151-0899-4d8e-811a-e8ff83d08148",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 15 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a8a84a3c-2a7b-4ea4-be19-c6776c1c7726",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 16 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6c3c8a6a-c71a-4726-894f-9a15b252283d",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 17 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "af123556-6f94-4358-8a6b-76b41725e4d1",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 18 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8e30c2aa-a229-4e27-aaa8-cf2d5b92cdf5",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 19 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0b44a69a-98e0-43bd-9034-13759bf6f299",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 20 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "cf5456cd-2c6e-4b28-b1db-49b543f0090f",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 21 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1cb152ac-3de3-46a6-8d36-7eeff184ba9c",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 22 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "646ac874-cc4e-4cc7-a566-10ceec5f03f9",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 23 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a2fed17a-783a-4fa1-8b35-8e9a477b24b7",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 24 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f3de6604-8ab8-4510-943e-6aa1becd1ac1",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 25 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "43131521-7d5d-4a68-b1cc-6ea97549f110",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 26 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d28c8a81-47d4-4870-8117-671781ceaf63",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 27 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0f132297-ce58-432c-a023-1f4b1d25c4a9",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 28 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6c71e209-b613-45e4-a770-165d4b36ed8f",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 29 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "4251658e-89e8-47b6-b612-fd9e1a17b17e",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 30 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1c26cd5e-9131-4660-914e-13d5de6978a0",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 31 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "dcb0389e-2aaf-45a3-b661-d22ebbe18e16",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 32 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8d5f8a8d-0d31-4528-ba71-a75f508412ad",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 33 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c92f292e-937c-40fc-8d5b-ba13f95d0f8c",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 34 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "4cf1d235-db7b-49c2-8deb-90cfff3dc39a",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 35 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "99f806b5-f01a-4903-8952-3f39d4c6bf63",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 36 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d8d6cb29-2b14-4f46-ae0e-76769dad217d",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 37 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ba752560-7fa6-43c1-b00d-3e82a68f2baf",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 38 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "84181a4f-7e82-4046-81b8-675a4b0ce9a4",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 39 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "514093b7-c555-4644-b424-2c4c7a94bb3a",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 40 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d31c9bd6-3c56-4819-948c-494d1cfe4c4d",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 41 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f5904736-592f-4b3d-b7da-c0f2ca17af79",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 42 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2af7463d-15f4-4f5f-8047-00377783e331",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 43 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "a975f566-6ce0-46a8-9581-e06ad7d8e927",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 44 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d961c7f2-9851-41c3-b4a3-de7d585f83e2",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 45 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d578615e-a535-45b5-a0e0-c5abf9a62f97",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 46 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ebdca72c-02de-474d-80d3-c4cda8c2c0d2",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 47 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9672cc6e-b39b-4ba2-895a-14587cb43e3a",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 48 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "525a4c78-d443-42d2-9dc6-7e13c4da85d7",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 49 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9b155b10-dc32-49fc-966c-3bca665efdf5",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 50 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "637b7127-f0a4-4df4-9ba1-3df3c13e1024",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 51 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2fe68cf5-e606-40bc-8034-1e4962436050",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 52 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2573355e-5f13-4808-95eb-8ad2e062cf7c",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 53 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d5d53be9-d1fc-44d9-8e20-00f2c8cd11d2",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 54 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "fd00d3ea-4cc6-4270-a295-6251a679e003",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 55 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5898deef-6a3d-4583-bf99-a600e38e50f1",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 56 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8c2ef9a5-d97a-4bb4-90c6-2759f7177f05",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 57 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "586339c3-2150-4f2e-9690-2e8182ea9ecf",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 58 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7af7bd81-ea7d-4ef6-8d5d-af2f17c545d3",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 59 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e48baf5e-3011-4af5-a9ca-9f6268d47d4f",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 60 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c45b6405-0382-4232-966d-a8166959dcc8",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 61 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "05b79094-1353-4ce6-b353-6776f9f860b3",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 62 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "3195e023-5822-4a78-b99f-5827abcc8d0a",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 63 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d3ed9cd1-b375-4e76-ae8e-7c531854404f",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 64 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "64db6f9e-e6c7-46cc-927f-2f7e96c5522d",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 65 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5a6c7ee6-f1fb-44c1-9a17-43b0b4cf5ef6",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 66 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ca5d48f3-c3f4-4b6f-b357-d11d75b46139",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 67 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8f302cc8-1b8b-43ec-84a7-27b6429314ff",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 68 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "23ccfb50-a548-422a-9f2b-24d95a8dc45b",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 69 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "659bcb70-f610-43a9-ae13-6255a93154ab",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 70 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9577d773-417f-4d7e-b0bb-37ed227335f6",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 71 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8f2702cd-d98b-4429-b0fb-5f2b0a2748d3",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 72 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c90e4713-4128-44a3-b410-06cad2cc3a69",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 73 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "fdf083c3-6a40-4e40-a05b-a022bf68ed78",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 74 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "fc036fc5-2b93-4f69-93da-f37bc7e51b66",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 75 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e50dbe29-806a-49e7-998b-b7a60bc69233",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 76 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "52081825-2b76-4ae1-8133-e43a5920c8cd",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 77 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "bba74636-a367-44cc-b643-6ce2cdd1a863",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 78 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "31063140-3b23-4386-8c2a-1b54217fa915",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 79 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8b77c9ed-f406-4002-b233-945ecb9124e0",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 80 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "84838214-fd04-4a2e-a501-e9ba6fce871a",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 81 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "80095e84-b118-4ef1-be46-fcfe78d73e4e",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 82 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "63b3e1e6-b1a7-44bf-ad3d-4304a22badeb",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 83 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6421625d-6fa7-4da5-a84e-65ad7cdb8afb",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 84 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "bdd734ed-1ed0-4ded-9ded-0ba1c22816cc",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 85 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2c67104c-56e6-45b4-b5b4-394c63ac482e",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 86 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b91a4673-3b1d-428f-955c-5d1560ff17be",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 87 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "41746fb0-ea02-4b4c-922a-bb94291b8460",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 88 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ae261665-7378-4112-a3e5-9487aa406817",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 89 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c222df01-45ab-4924-bb9f-f123b33b838c",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 90 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0f54bf6f-dff0-4977-b48e-9bc40cc56971",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 91 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "425ddee3-d85b-40bb-bdcc-06dd88d72751",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 92 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b8285b23-2814-488a-8680-f6376e327c7c",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 93 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5d28a38d-e04c-443f-9367-f1e32d038d4e",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 94 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "75e2e35a-fa83-4a37-8de2-10c772188810",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 95 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "09e5d86c-c99b-4088-b5c4-ed4987efcaca",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 96 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "185a3371-830f-452d-b318-0eaf5a613fd6",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 97 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d0694171-737d-4930-bc2a-439024bdeb05",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 98 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5c681210-aeba-40fa-bb90-a1470417bbfe",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 99 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "bc19689c-1648-4bf5-b30f-23335f2facce",
+    "category": "dev",
+    "level": "expert",
+    "text": "Exemple question 100 — catégorie dev niveau expert : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  }
+]

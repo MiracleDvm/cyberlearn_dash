@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "856c2361-69b7-4aa5-977a-d512ce2f06e4",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 1 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "bf890260-cf13-408a-aab0-6ce0f39d404d",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 2 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e5c50bad-3dbb-4ca9-a77d-0a0861a6d803",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 3 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5c9b82c7-a940-427d-a07f-8cb20574ae02",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 4 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "3f9e1dd2-a843-43d0-80f6-492bcd91bbc0",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 5 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9008c957-fc38-4b9d-8b3c-6dc05b169b7f",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 6 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "4a626326-c3a0-4700-87ee-2702acc21982",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 7 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "bd7c0289-124b-479c-8699-81d219a86ae9",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 8 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7d137e14-145f-4fcc-b0ac-abad282fa1c3",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 9 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d4be25ba-07a4-4aa5-a364-71776396ec53",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 10 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c39d4e7e-7c88-4c7d-91b3-516a38daee46",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 11 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "55dc0fb6-6341-4699-902d-41800c21a918",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 12 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "03713c06-5d65-4f25-bd1e-2eb108bb470b",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 13 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f24fe45a-6f03-4dcc-b2a5-8183650802fc",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 14 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9ce6161b-6aed-4ec0-83a9-1d5fb1732cbe",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 15 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "eda8d0ee-8e02-4a53-b3f7-5b17e9d23015",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 16 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ccd53067-499a-4523-a3a0-dac2e7dbb0f1",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 17 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "40439e2f-9a59-45a9-b131-6189ceb5ded6",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 18 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "15e04b11-f781-4454-aa18-f943d00ee03a",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 19 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ea8ff255-78ae-4681-9e58-d8984b9a3a6e",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 20 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "92b9d6bd-e59b-4c77-8015-e1aced27ef45",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 21 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e22aa0eb-c852-4fbf-ae2b-d68f0b5ba7e6",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 22 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "67515b41-d48c-4795-a264-080286878ada",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 23 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "592e36eb-1b6b-4a5c-becd-f122ed920f9c",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 24 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0fd8a1a9-5055-4e96-8576-a6d74e551075",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 25 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d30d632e-523e-4d2e-941b-83e585f4a246",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 26 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0068d6b5-6cbc-4286-8896-f9b79daf76ef",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 27 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2b78a16e-4f9b-4a8b-8b94-bc99b6a1a4c7",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 28 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "dfcb75e5-cad9-4838-bc91-56d30bbfbc5d",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 29 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9d59907e-9c31-4758-bb0a-6acd41c45ac3",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 30 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "65ac1ec5-a8a4-4721-a02a-4bb14737f1b7",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 31 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "334964aa-b4a6-4e6f-bf9b-f16a8a96e632",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 32 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "63bc311d-f1ec-44cd-a4f9-86b1c57d35e3",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 33 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b34f30d4-dde4-42ea-9999-d7f512578ec7",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 34 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e230bce6-7c97-4cde-976c-1429bc7be7b3",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 35 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d7f68226-3faf-49bc-8e10-6aa7d52534a3",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 36 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "58779d95-0634-4238-b0d6-a554048c4c63",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 37 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8847111d-7623-40bc-a89a-6dbecf8acc52",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 38 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "755b05f1-0d67-4782-a313-52efa41d8428",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 39 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6a6afaed-5d68-459d-9116-63da3938a9bf",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 40 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "3b36df61-5e02-48dc-b6e5-eef9fea4aa92",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 41 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9dc1370a-58f3-4fa9-85ed-0fc8b4989a33",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 42 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d1dc888e-fabf-4202-b637-6f3812ce702e",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 43 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b9bcf2a6-f69c-4081-8537-7fe56e8e9e82",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 44 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f8c92580-c346-4423-bcc0-39e135eafc94",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 45 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "73bb9abd-3f42-45a3-832b-4bf50458d51b",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 46 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "44ded106-7661-45bb-a568-c0afb9738f53",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 47 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "89724ab6-427a-41c9-95ab-501d04151c02",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 48 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "724bdcdd-7758-49be-9241-be3fe4db01cc",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 49 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "739d02d9-cd85-48a1-b12c-1ef9b10d050d",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 50 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f9c844ec-8f90-45f4-a957-c627921cb842",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 51 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "53439aa6-7914-4498-8390-6b1504ed2a1a",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 52 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e1c82384-d816-4626-8f58-a7638e6246a4",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 53 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "32da0fcf-f8f0-4ff7-a639-266924d898f0",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 54 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "df340395-d41c-47fe-ab42-b8ff4c748344",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 55 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b7468d48-24aa-4229-b392-8d868ff5448b",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 56 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "209db1af-e3b5-465c-831e-83229a7b0940",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 57 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "4cf7c22e-5e54-4ae0-9824-64deb1883649",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 58 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "9d07f4dc-4e01-4f13-9ddb-0b04219da336",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 59 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "0bf3e2d9-050a-487e-a4b7-828569830376",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 60 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "82e7cbaf-eb65-48b3-92b1-91c2dc4e16f8",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 61 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "95e3fd4f-30e6-42bc-a50f-6cd0cb1686d5",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 62 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "cac85d84-acde-4d19-a520-103a1f16ea19",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 63 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "75f69f27-e523-4499-8687-1a889699ec88",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 64 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7ffa9edd-b015-4c63-8a9a-078a0d1642fc",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 65 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e6f334a3-71a8-4a67-910e-abcdf25cac27",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 66 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "f30e01a9-68d8-464f-b2c9-7c237c3622ff",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 67 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "060fc5a1-0ee9-44b9-8c81-765b7f91deb4",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 68 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "262adef4-ce88-4dc4-91c3-383a88a0d086",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 69 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "63e45024-7f73-465c-9cff-afc864be8989",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 70 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8b6a5cdd-e996-4ab9-895f-b69b7f16fe8e",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 71 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c271824a-ba91-4748-9cd6-36423a1d383c",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 72 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6caaa4be-e414-44f9-8804-2119f3db85ef",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 73 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "d716f6e9-c938-4d42-8e21-128fe3b2a205",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 74 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "82967bc2-4b11-4ef4-aebe-368971d46597",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 75 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "ab7949b9-fc58-439f-9374-e0b43eed6966",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 76 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "7bad8588-95c1-4f06-99d6-2afb3a987d0d",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 77 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "4b9d8f16-92f8-4c21-8c58-ae50440a2645",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 78 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "48a52e5d-6afa-483b-b780-4025f4b775e2",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 79 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "8b034f22-fd9d-4846-8c9d-d56176c476fc",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 80 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "137a640e-d08a-485f-ac2d-d2f2ada75528",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 81 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "75ee88ba-526b-48a6-9ee6-e98a0612cfda",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 82 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "2659d649-866e-4779-a3e2-495c9d92cbb0",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 83 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "98a2e0c7-a913-48e6-a543-07d892aedabe",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 84 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "e4839dbd-7056-4db8-8473-5156095d8a43",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 85 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b2f1ea63-2b37-4491-a151-8c22a6d0e1fc",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 86 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "02db1353-624c-4fa1-ad76-391f18efffb9",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 87 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "5db3214a-01ae-4c0a-b937-b858286f14cf",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 88 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "58c05496-adea-491c-8026-8ce0b6829309",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 89 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b43904d1-9465-4de1-86cd-81c8a5c559c4",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 90 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "af4730f5-4bdd-49ce-b9c0-1208969b0410",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 91 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6b9858fa-5912-4c63-bf27-244c3f265e09",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 92 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "1d6e076a-d21d-4006-b16e-2387cfd2a7c1",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 93 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "54559b3a-5b86-4f34-aa94-61cd11cdd7a6",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 94 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Explication: la bonne réponse est Option 3.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "b9877d22-c350-44ac-8352-06bda0ea8a62",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 95 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "6bb66a68-68af-4adc-9bf2-b262173b93d7",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 96 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "146835aa-c3d6-4953-8e6e-4bdc5f19b4cf",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 97 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "c833a93c-eb32-4f15-b26f-0b176c5392ae",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 98 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Explication: la bonne réponse est Option 2.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "4efc7a38-2b0e-41c1-84d8-d77e6c2f1c31",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 99 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 0,
+    "explanation": "Explication: la bonne réponse est Option 1.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "bea85b6e-2179-4196-9f2f-b961ec301198",
+    "category": "entreprise",
+    "level": "intermediaire",
+    "text": "Exemple question 100 — catégorie entreprise niveau intermediaire : Quelle est la bonne réponse ?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Explication: la bonne réponse est Option 4.",
+    "tags": [
+      "sample",
+      "auto"
+    ],
+    "is_active": true
+  }
+]
